@@ -1,4 +1,4 @@
-Connected Car solution PoC on Azure Service Fabric
+Connected Car solution PoC using Azure Service Fabric
 
 The Architecture of solution is as shown below
 
